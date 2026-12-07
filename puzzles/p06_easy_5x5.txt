@@ -1,0 +1,9 @@
+@name: p06_easy_5x5
+@difficulty: easy
+@size: 5x5
+
+..1..
+.#.#.
+1.#.1
+.#.#.
+..1..

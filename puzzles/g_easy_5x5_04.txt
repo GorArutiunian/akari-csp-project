@@ -1,0 +1,10 @@
+@name: g_easy_5x5_04
+@difficulty: easy
+@size: 5x5
+@notes: generated
+
+.....
+#..1#
+#....
+..0.#
+.0...

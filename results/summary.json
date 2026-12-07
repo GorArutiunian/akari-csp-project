@@ -1,0 +1,494 @@
+{
+  "n_puzzles": 53,
+  "n_runs": 212,
+  "methods": {
+    "bt": {
+      "label": "Basic Backtracking",
+      "n": 53,
+      "success_count": 53,
+      "success_rate": 100.0,
+      "avg_runtime_ms": 1.257770433818772,
+      "median_runtime_ms": 0.12983300257474184,
+      "avg_nodes": 872.622641509434,
+      "median_nodes": 87,
+      "avg_backtracks": 448.39622641509436,
+      "median_backtracks": 9,
+      "min_runtime_ms": 0.005249996320344508,
+      "max_runtime_ms": 20.887040998786688,
+      "mean_runtime_ms": 1.257770433818772,
+      "mean_nodes": 872.622641509434,
+      "mean_backtracks": 448.39622641509436
+    },
+    "mrv": {
+      "label": "Backtracking + MRV",
+      "n": 53,
+      "success_count": 53,
+      "success_rate": 100.0,
+      "avg_runtime_ms": 93.9552177741513,
+      "median_runtime_ms": 0.7853749993955716,
+      "avg_nodes": 18999.64150943396,
+      "median_nodes": 142,
+      "avg_backtracks": 10984.849056603774,
+      "median_backtracks": 37,
+      "min_runtime_ms": 0.007208000170066953,
+      "max_runtime_ms": 2911.9718330039177,
+      "mean_runtime_ms": 93.9552177741513,
+      "mean_nodes": 18999.64150943396,
+      "mean_backtracks": 10984.849056603774
+    },
+    "fc": {
+      "label": "Backtracking + Forward Checking",
+      "n": 53,
+      "success_count": 53,
+      "success_rate": 100.0,
+      "avg_runtime_ms": 1.2546862634272262,
+      "median_runtime_ms": 0.17170899809570983,
+      "avg_nodes": 311.1132075471698,
+      "median_nodes": 43,
+      "avg_backtracks": 299.1509433962264,
+      "median_backtracks": 7,
+      "min_runtime_ms": 0.012874996173195541,
+      "max_runtime_ms": 18.985082999279257,
+      "mean_runtime_ms": 1.2546862634272262,
+      "mean_nodes": 311.1132075471698,
+      "mean_backtracks": 299.1509433962264
+    },
+    "mrv_fc": {
+      "label": "MRV + Forward Checking",
+      "n": 53,
+      "success_count": 53,
+      "success_rate": 100.0,
+      "avg_runtime_ms": 9.492051943901592,
+      "median_runtime_ms": 0.35470900184009224,
+      "avg_nodes": 1700.867924528302,
+      "median_nodes": 38,
+      "avg_backtracks": 2425.6415094339623,
+      "median_backtracks": 0,
+      "min_runtime_ms": 0.01116600469686091,
+      "max_runtime_ms": 186.0216249988298,
+      "mean_runtime_ms": 9.492051943901592,
+      "mean_nodes": 1700.867924528302,
+      "mean_backtracks": 2425.6415094339623
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "bt": {
+        "n": 20,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 0.17612289993849117,
+        "avg_nodes": 143.8,
+        "avg_backtracks": 63.9,
+        "mean_nodes": 143.8,
+        "mean_runtime_ms": 0.17612289993849117,
+        "mean_backtracks": 63.9
+      },
+      "mrv": {
+        "n": 20,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 0.7173145495471545,
+        "avg_nodes": 299.65,
+        "avg_backtracks": 143.45,
+        "mean_nodes": 299.65,
+        "mean_runtime_ms": 0.7173145495471545,
+        "mean_backtracks": 143.45
+      },
+      "fc": {
+        "n": 20,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 0.1232688497111667,
+        "avg_nodes": 36.05,
+        "avg_backtracks": 23.55,
+        "mean_nodes": 36.05,
+        "mean_runtime_ms": 0.1232688497111667,
+        "mean_backtracks": 23.55
+      },
+      "mrv_fc": {
+        "n": 20,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 0.16477090102853253,
+        "avg_nodes": 27.3,
+        "avg_backtracks": 15.7,
+        "mean_nodes": 27.3,
+        "mean_runtime_ms": 0.16477090102853253,
+        "mean_backtracks": 15.7
+      }
+    },
+    "hard": {
+      "bt": {
+        "n": 15,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 3.6762305991336084,
+        "avg_nodes": 2461.133333333333,
+        "avg_backtracks": 1313.7333333333333,
+        "mean_nodes": 2461.133333333333,
+        "mean_runtime_ms": 3.6762305991336084,
+        "mean_backtracks": 1313.7333333333333
+      },
+      "mrv": {
+        "n": 15,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 329.63853880161577,
+        "avg_nodes": 66397.73333333334,
+        "avg_backtracks": 38483.26666666667,
+        "mean_nodes": 66397.73333333334,
+        "mean_runtime_ms": 329.63853880161577,
+        "mean_backtracks": 38483.26666666667
+      },
+      "fc": {
+        "n": 15,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 3.8595165320051215,
+        "avg_nodes": 940.6666666666666,
+        "avg_backtracks": 951.5333333333333,
+        "mean_nodes": 940.6666666666666,
+        "mean_runtime_ms": 3.8595165320051215,
+        "mean_backtracks": 951.5333333333333
+      },
+      "mrv_fc": {
+        "n": 15,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 32.731924999582894,
+        "avg_nodes": 5918.866666666667,
+        "avg_backtracks": 8530.6,
+        "mean_nodes": 5918.866666666667,
+        "mean_runtime_ms": 32.731924999582894,
+        "mean_backtracks": 8530.6
+      }
+    },
+    "medium": {
+      "bt": {
+        "n": 18,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 0.4442175559233874,
+        "avg_nodes": 358.6666666666667,
+        "avg_backtracks": 154.5,
+        "mean_nodes": 358.6666666666667,
+        "mean_runtime_ms": 0.4442175559233874,
+        "mean_backtracks": 154.5
+      },
+      "mrv": {
+        "n": 18,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 1.1501205008244142,
+        "avg_nodes": 279,
+        "avg_backtracks": 115.5,
+        "mean_nodes": 279,
+        "mean_runtime_ms": 1.1501205008244142,
+        "mean_backtracks": 115.5
+      },
+      "fc": {
+        "n": 18,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 0.34112483263015747,
+        "avg_nodes": 92.11111111111111,
+        "avg_backtracks": 61.72222222222222,
+        "mean_nodes": 92.11111111111111,
+        "mean_runtime_ms": 0.34112483263015747,
+        "mean_backtracks": 61.72222222222222
+      },
+      "mrv_fc": {
+        "n": 18,
+        "success_rate": 100.0,
+        "avg_runtime_ms": 0.4891366673594651,
+        "avg_nodes": 45.388888888888886,
+        "avg_backtracks": 15.88888888888889,
+        "mean_nodes": 45.388888888888886,
+        "mean_runtime_ms": 0.4891366673594651,
+        "mean_backtracks": 15.88888888888889
+      }
+    }
+  },
+  "by_size": {
+    "4x4": {
+      "bt": {
+        "n": 8,
+        "avg_runtime_ms": 0.033843624805740546,
+        "avg_nodes": 26.5,
+        "avg_backtracks": 3.25,
+        "mean_nodes": 26.5
+      },
+      "mrv": {
+        "n": 8,
+        "avg_runtime_ms": 0.1286664983126684,
+        "avg_nodes": 44,
+        "avg_backtracks": 11.875,
+        "mean_nodes": 44
+      },
+      "fc": {
+        "n": 8,
+        "avg_runtime_ms": 0.05902099837840069,
+        "avg_nodes": 14,
+        "avg_backtracks": 1.75,
+        "mean_nodes": 14
+      },
+      "mrv_fc": {
+        "n": 8,
+        "avg_runtime_ms": 0.06956262495805277,
+        "avg_nodes": 13.5,
+        "avg_backtracks": 1.25,
+        "mean_nodes": 13.5
+      }
+    },
+    "5x5": {
+      "bt": {
+        "n": 11,
+        "avg_runtime_ms": 0.2683144550908103,
+        "avg_nodes": 214.36363636363637,
+        "avg_backtracks": 99.63636363636364,
+        "mean_nodes": 214.36363636363637
+      },
+      "mrv": {
+        "n": 11,
+        "avg_runtime_ms": 1.4109886370451106,
+        "avg_nodes": 573,
+        "avg_backtracks": 285.27272727272725,
+        "mean_nodes": 573
+      },
+      "fc": {
+        "n": 11,
+        "avg_runtime_ms": 0.17682200070174242,
+        "avg_nodes": 45.45454545454545,
+        "avg_backtracks": 31.181818181818183,
+        "mean_nodes": 45.45454545454545
+      },
+      "mrv_fc": {
+        "n": 11,
+        "avg_runtime_ms": 0.3791516375548037,
+        "avg_nodes": 54.45454545454545,
+        "avg_backtracks": 43.36363636363637,
+        "mean_nodes": 54.45454545454545
+      }
+    },
+    "8x8": {
+      "bt": {
+        "n": 9,
+        "avg_runtime_ms": 5.590944444217409,
+        "avg_nodes": 3767.3333333333335,
+        "avg_backtracks": 2053.4444444444443,
+        "mean_nodes": 3767.3333333333335
+      },
+      "mrv": {
+        "n": 9,
+        "avg_runtime_ms": 80.38384711269626,
+        "avg_nodes": 16040.666666666666,
+        "avg_backtracks": 13996.222222222223,
+        "mean_nodes": 16040.666666666666
+      },
+      "fc": {
+        "n": 9,
+        "avg_runtime_ms": 5.916411776625965,
+        "avg_nodes": 1452.3333333333333,
+        "avg_backtracks": 1508.888888888889,
+        "mean_nodes": 1452.3333333333333
+      },
+      "mrv_fc": {
+        "n": 9,
+        "avg_runtime_ms": 34.983888999300284,
+        "avg_nodes": 6515.888888888889,
+        "avg_backtracks": 9475.666666666666,
+        "mean_nodes": 6515.888888888889
+      }
+    },
+    "9x9": {
+      "bt": {
+        "n": 5,
+        "avg_runtime_ms": 0.9469749988056719,
+        "avg_nodes": 589,
+        "avg_backtracks": 245,
+        "mean_nodes": 589
+      },
+      "mrv": {
+        "n": 5,
+        "avg_runtime_ms": 844.1484998023952,
+        "avg_nodes": 170306.8,
+        "avg_backtracks": 90256.6,
+        "mean_nodes": 170306.8
+      },
+      "fc": {
+        "n": 5,
+        "avg_runtime_ms": 0.9052333974977955,
+        "avg_nodes": 200.4,
+        "avg_backtracks": 138.6,
+        "mean_nodes": 200.4
+      },
+      "mrv_fc": {
+        "n": 5,
+        "avg_runtime_ms": 35.14514980051899,
+        "avg_nodes": 6020,
+        "avg_backtracks": 8535.6,
+        "mean_nodes": 6020
+      }
+    },
+    "6x6": {
+      "bt": {
+        "n": 9,
+        "avg_runtime_ms": 0.33517122372157043,
+        "avg_nodes": 301.55555555555554,
+        "avg_backtracks": 129.33333333333334,
+        "mean_nodes": 301.55555555555554
+      },
+      "mrv": {
+        "n": 9,
+        "avg_runtime_ms": 1.1181528882136464,
+        "avg_nodes": 287.77777777777777,
+        "avg_backtracks": 120,
+        "mean_nodes": 287.77777777777777
+      },
+      "fc": {
+        "n": 9,
+        "avg_runtime_ms": 0.26685166570435587,
+        "avg_nodes": 83.55555555555556,
+        "avg_backtracks": 56.77777777777778,
+        "mean_nodes": 83.55555555555556
+      },
+      "mrv_fc": {
+        "n": 9,
+        "avg_runtime_ms": 0.32998611196591,
+        "avg_nodes": 32.111111111111114,
+        "avg_backtracks": 4.777777777777778,
+        "mean_nodes": 32.111111111111114
+      }
+    },
+    "7x7": {
+      "bt": {
+        "n": 9,
+        "avg_runtime_ms": 0.5949352206597622,
+        "avg_nodes": 456.1111111111111,
+        "avg_backtracks": 196.88888888888889,
+        "mean_nodes": 456.1111111111111
+      },
+      "mrv": {
+        "n": 9,
+        "avg_runtime_ms": 0.9778521125554107,
+        "avg_nodes": 203.22222222222223,
+        "avg_backtracks": 70.55555555555556,
+        "mean_nodes": 203.22222222222223
+      },
+      "fc": {
+        "n": 9,
+        "avg_runtime_ms": 0.43063877819804475,
+        "avg_nodes": 116.11111111111111,
+        "avg_backtracks": 79.22222222222223,
+        "mean_nodes": 116.11111111111111
+      },
+      "mrv_fc": {
+        "n": 9,
+        "avg_runtime_ms": 0.5309445558749657,
+        "avg_nodes": 44.666666666666664,
+        "avg_backtracks": 7.777777777777778,
+        "mean_nodes": 44.666666666666664
+      }
+    },
+    "3x3": {
+      "bt": {
+        "n": 2,
+        "avg_runtime_ms": 0.007645998266525567,
+        "avg_nodes": 4.5,
+        "avg_backtracks": 0.5,
+        "mean_nodes": 4.5
+      },
+      "mrv": {
+        "n": 2,
+        "avg_runtime_ms": 0.007583501428598538,
+        "avg_nodes": 3.5,
+        "avg_backtracks": 0,
+        "mean_nodes": 3.5
+      },
+      "fc": {
+        "n": 2,
+        "avg_runtime_ms": 0.014937497326172888,
+        "avg_nodes": 3.5,
+        "avg_backtracks": 0.5,
+        "mean_nodes": 3.5
+      },
+      "mrv_fc": {
+        "n": 2,
+        "avg_runtime_ms": 0.011229003575863317,
+        "avg_nodes": 2.5,
+        "avg_backtracks": 0,
+        "mean_nodes": 2.5
+      }
+    }
+  },
+  "solvable_methods": {
+    "bt": {
+      "label": "Basic Backtracking",
+      "n": 53,
+      "success_count": 53,
+      "success_rate": 100.0,
+      "avg_runtime_ms": 1.257770433818772,
+      "median_runtime_ms": 0.12983300257474184,
+      "avg_nodes": 872.622641509434,
+      "median_nodes": 87,
+      "avg_backtracks": 448.39622641509436,
+      "median_backtracks": 9,
+      "min_runtime_ms": 0.005249996320344508,
+      "max_runtime_ms": 20.887040998786688,
+      "mean_runtime_ms": 1.257770433818772,
+      "mean_nodes": 872.622641509434,
+      "mean_backtracks": 448.39622641509436,
+      "short": "BT"
+    },
+    "mrv": {
+      "label": "Backtracking + MRV",
+      "n": 53,
+      "success_count": 53,
+      "success_rate": 100.0,
+      "avg_runtime_ms": 93.9552177741513,
+      "median_runtime_ms": 0.7853749993955716,
+      "avg_nodes": 18999.64150943396,
+      "median_nodes": 142,
+      "avg_backtracks": 10984.849056603774,
+      "median_backtracks": 37,
+      "min_runtime_ms": 0.007208000170066953,
+      "max_runtime_ms": 2911.9718330039177,
+      "mean_runtime_ms": 93.9552177741513,
+      "mean_nodes": 18999.64150943396,
+      "mean_backtracks": 10984.849056603774,
+      "short": "MRV"
+    },
+    "fc": {
+      "label": "Backtracking + Forward Checking",
+      "n": 53,
+      "success_count": 53,
+      "success_rate": 100.0,
+      "avg_runtime_ms": 1.2546862634272262,
+      "median_runtime_ms": 0.17170899809570983,
+      "avg_nodes": 311.1132075471698,
+      "median_nodes": 43,
+      "avg_backtracks": 299.1509433962264,
+      "median_backtracks": 7,
+      "min_runtime_ms": 0.012874996173195541,
+      "max_runtime_ms": 18.985082999279257,
+      "mean_runtime_ms": 1.2546862634272262,
+      "mean_nodes": 311.1132075471698,
+      "mean_backtracks": 299.1509433962264,
+      "short": "FC"
+    },
+    "mrv_fc": {
+      "label": "MRV + Forward Checking",
+      "n": 53,
+      "success_count": 53,
+      "success_rate": 100.0,
+      "avg_runtime_ms": 9.492051943901592,
+      "median_runtime_ms": 0.35470900184009224,
+      "avg_nodes": 1700.867924528302,
+      "median_nodes": 38,
+      "avg_backtracks": 2425.6415094339623,
+      "median_backtracks": 0,
+      "min_runtime_ms": 0.01116600469686091,
+      "max_runtime_ms": 186.0216249988298,
+      "mean_runtime_ms": 9.492051943901592,
+      "mean_nodes": 1700.867924528302,
+      "mean_backtracks": 2425.6415094339623,
+      "short": "MRV+FC"
+    }
+  },
+  "conclusions": [
+    "Saved study: 53 puzzles / 212 runs.",
+    "Tables show overall medians and means, plus mean metrics by difficulty and board size.",
+    "Mean values average runtime / nodes / backtracks across the puzzle set for each solver.",
+    "FC cuts search. MRV helps more once domains shrink, so MRV+FC is usually the best combo."
+  ]
+}

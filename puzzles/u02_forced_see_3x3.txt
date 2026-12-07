@@ -1,0 +1,8 @@
+@name: u02_forced_see_3x3
+@difficulty: unsolvable
+@size: 3x3
+@notes: Corner clues of 1 force bulbs that see each other
+
+1.1
+...
+1.1

@@ -1,0 +1,9 @@
+@name: g_easy_4x4_02
+@difficulty: easy
+@size: 4x4
+@notes: generated
+
+.2#.
+....
+....
+....

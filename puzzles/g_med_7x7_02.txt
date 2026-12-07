@@ -1,0 +1,12 @@
+@name: g_med_7x7_02
+@difficulty: medium
+@size: 7x7
+@notes: generated
+
+.......
+.......
+#..##..
+....#..
+10...12
+....#..
+.....#1

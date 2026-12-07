@@ -1,0 +1,8 @@
+@name: u03_zero_blocks_light_3x3
+@difficulty: unsolvable
+@size: 3x3
+@notes: 0-clues forbid bulbs on all whites; cells stay dark
+
+.0.
+0#0
+.0.

@@ -1,0 +1,7 @@
+@name: p02_easy_3x3
+@difficulty: easy
+@size: 3x3
+
+1#1
+.#.
+1#1

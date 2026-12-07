@@ -1,0 +1,9 @@
+@name: u04_conflicting_clues_4x4
+@difficulty: unsolvable
+@size: 4x4
+@notes: Top/bottom 2-clues overconstrain shared visibility
+
+2.2.
+....
+....
+2.2.

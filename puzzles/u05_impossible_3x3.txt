@@ -1,0 +1,8 @@
+@name: u05_impossible_3x3
+@difficulty: unsolvable
+@size: 3x3
+@notes: Classic impossible: adjacent 1-clues force conflicting bulbs
+
+.1.
+1#1
+.1.

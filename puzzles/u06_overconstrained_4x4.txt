@@ -1,0 +1,9 @@
+@name: u06_overconstrained_4x4
+@difficulty: unsolvable
+@size: 4x4
+@notes: Four corner 2-clues cannot be satisfied without bulbs seeing each other
+
+2..2
+....
+....
+2..2

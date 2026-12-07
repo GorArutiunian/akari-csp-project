@@ -1,0 +1,8 @@
+@name: u01_clue_overflow_3x3
+@difficulty: unsolvable
+@size: 3x3
+@notes: Clue 4 at corner exceeds adjacent whites
+
+4..
+...
+...

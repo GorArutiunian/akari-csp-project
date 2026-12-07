@@ -1,0 +1,9 @@
+@name: p10_med_5x5
+@difficulty: medium
+@size: 5x5
+
+..2..
+.#.#.
+2...2
+.#.#.
+..2..

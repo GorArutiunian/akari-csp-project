@@ -1,0 +1,8 @@
+@name: p04_easy_4x4
+@difficulty: easy
+@size: 4x4
+
+.2..
+#..#
+#..#
+..2.
